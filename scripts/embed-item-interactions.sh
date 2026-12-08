@@ -11,11 +11,15 @@ python3 -I - "$esb" "$ii" "$out" <<'PY'
 import sys, zipfile
 esb, ii, out = sys.argv[1:]
 with zipfile.ZipFile(esb) as src, zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as dst:
+    replaced = 0
     for item in src.infolist():
         if item.filename.startswith("META-INF/jars/iteminteractions-fabric") and item.filename.endswith(".jar"):
             dst.write(ii, item.filename)
+            replaced += 1
         else:
             dst.writestr(item, src.read(item.filename))
+if replaced != 1:
+    sys.exit(f"expected one embedded Item Interactions jar in {esb}, replaced {replaced}")
 print(out)
 PY
 mv "$out" "$esb"
