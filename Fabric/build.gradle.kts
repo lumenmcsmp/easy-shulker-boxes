@@ -14,7 +14,7 @@ dependencies {
 // Extra metadata on top of what the convention plugin generates: the fork's author, the optional LeivurUI config screen.
 tasks.withType<net.fabricmc.loom.task.FabricModJsonV1Task>().configureEach {
     json {
-        author("LeivurGargiulo")
+        author("LumenMC")
         recommends("leivurui", ">=0.2.0")
         entrypoint("modmenu", "fuzs.easyshulkerboxes.fabric.client.EasyShulkerBoxesModMenu")
     }
