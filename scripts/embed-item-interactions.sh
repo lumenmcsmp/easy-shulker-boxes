@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Replaces the Item Interactions jar embedded in the built Easy Shulker Boxes jar with the fork build from ../ItemInteractions
-# (the fork adds the "+" indicator and the LeivurUI config screen). The jar is rewritten in place, so build/libs holds a single release jar.
+# (the fork adds the "+" indicator and the LumenUI config screen). The jar is rewritten in place, so build/libs holds a single release jar.
 # Usage: scripts/embed-item-interactions.sh [esb-jar] [ii-fork-jar]
 set -euo pipefail
 here=$(cd "$(dirname "$0")/.." && pwd)

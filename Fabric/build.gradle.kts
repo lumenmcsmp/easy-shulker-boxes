@@ -11,11 +11,11 @@ dependencies {
     modCompileOnly("com.terraformersmc:modmenu:22.0.0-alpha.7") { isTransitive = false }
 }
 
-// Extra metadata on top of what the convention plugin generates: the fork's author, the optional LeivurUI config screen.
+// Extra metadata on top of what the convention plugin generates: the fork's author, the optional LumenUI config screen.
 tasks.withType<net.fabricmc.loom.task.FabricModJsonV1Task>().configureEach {
     json {
         author("LumenMC")
-        recommends("leivurui", ">=0.2.0")
+        recommends("lumenui", ">=0.3.0")
         entrypoint("modmenu", "fuzs.easyshulkerboxes.fabric.client.EasyShulkerBoxesModMenu")
     }
 }
