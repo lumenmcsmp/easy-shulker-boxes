@@ -18,9 +18,9 @@ public class EasyShulkerBoxes implements ModConstructor {
 
     @Override
     public void onAddDataPackFinders(PackRepositorySourcesContext context) {
-        context.registerBuiltInPack(SHULKER_BOXES_ID, Component.literal("Shulker Boxes"), true);
-        context.registerBuiltInPack(ENDER_CHEST_ID, Component.literal("Ender Chest"), true);
-        context.registerBuiltInPack(MOD_SUPPORT_ID, Component.literal("Mod Support"), false);
+        context.registerBuiltInPack(SHULKER_BOXES_ID, Component.translatable("easyshulkerboxes.pack.shulker_boxes"), true);
+        context.registerBuiltInPack(ENDER_CHEST_ID, Component.translatable("easyshulkerboxes.pack.ender_chest"), true);
+        context.registerBuiltInPack(MOD_SUPPORT_ID, Component.translatable("easyshulkerboxes.pack.mod_support"), false);
     }
 
     public static Identifier id(String path) {
