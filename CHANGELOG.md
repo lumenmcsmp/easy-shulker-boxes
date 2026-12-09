@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v26.3.9-mc26.3.x] - 2026-12-08
+
+### Fixed
+
+- Embeds Item Interactions fork 26.3.10: items are no longer deleted when a shulker box without enough room is clicked onto a crafting, furnace or trade result
+
 ## [v26.3.8-mc26.3.x] - 2026-12-08
 
 ### Fixed
